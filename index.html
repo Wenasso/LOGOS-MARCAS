@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background: transparent;
+    overflow: hidden;
+}
+
+.marquee {
+    width: 100%;
+    overflow: hidden;
+    padding: 25px 0;
+}
+
+.track {
+    display: flex;
+    width: max-content;
+    animation: scroll 30s linear infinite;
+    will-change: transform;
+}
+
+.group {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 90px;
+    padding-right: 90px;
+    flex-shrink: 0;
+}
+
+.group img {
+    width: 160px;
+    height: 75px;
+    object-fit: contain;
+    flex-shrink: 0;
+    display: block;
+}
+
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+@media (max-width: 600px) {
+    .group {
+        gap: 45px;
+        padding-right: 45px;
+    }
+
+    .group img {
+        width: 115px;
+        height: 60px;
+    }
+
+    .track {
+        animation-duration: 25s;
+    }
+}
+</style>
+</head>
+
+<body>
+<div class="marquee">
+    <div class="track">
+
+        <div class="group">
+            <img src="logos/LOGO%20DECODIK.png" alt="Decodik">
+            <img src="logos/LOGO%20MEN'S%20BEST.%20BASICS.png" alt="Men's Best Basics">
+            <img src="logos/LOGO%20ZZEN%20LABS.png" alt="ZZEN Labs">
+            <img src="logos/LOGO%20MISFITS.png" alt="Misfits">
+            <img src="logos/LOGO%20MAGNETIC.png" alt="Magnetic">
+        </div>
+
+        <div class="group" aria-hidden="true">
+            <img src="logos/LOGO%20DECODIK.png" alt="">
+            <img src="logos/LOGO%20MEN'S%20BEST.%20BASICS.png" alt="">
+            <img src="logos/LOGO%20ZZEN%20LABS.png" alt="">
+            <img src="logos/LOGO%20MISFITS.png" alt="">
+            <img src="logos/LOGO%20MAGNETIC.png" alt="">
+        </div>
+
+    </div>
+</div>
+</body>
+</html>
