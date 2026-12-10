@@ -35,17 +35,16 @@ html, body {
 .group {
     display: flex;
     align-items: center;
-    justify-content: flex-start;
     gap: 90px;
     padding-right: 90px;
-    flex-shrink: 0;
+    flex: none;
 }
 
 .group img {
     width: 160px;
     height: 75px;
     object-fit: contain;
-    flex-shrink: 0;
+    flex: none;
     display: block;
 }
 
@@ -54,7 +53,7 @@ html, body {
         transform: translateX(0);
     }
     to {
-        transform: translateX(-50%);
+        transform: translateX(calc(-50%));
     }
 }
 
